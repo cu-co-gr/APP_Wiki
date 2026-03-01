@@ -1,0 +1,88 @@
+{
+  "generated": "2026-03-01",
+  "total_articles": 71,
+  "articles_by_cluster": {
+    "platform-design": 57,
+    "methodology": 14
+  },
+  "articles_by_confidence": {
+    "high": 70,
+    "medium": 1
+  },
+  "articles_by_status": {
+    "extracted": 70,
+    "thin": 1
+  },
+  "glossary_terms": 691,
+  "validation": {
+    "articles_with_issues": 5,
+    "missing_frontmatter_fields": 0,
+    "broken_wikilinks": 34
+  },
+  "issues_detail": [
+    {
+      "slug": "exp-swa-building-block-view-pp134-143",
+      "cluster": "platform-design",
+      "issues": [
+        "Forward ref: [[Vehicle Update and Configuration Management]]",
+        "Forward ref: [[Persistency]]",
+        "Forward ref: [[Persistency]]",
+        "Forward ref: [[TimeSynchronization]]",
+        "Forward ref: [[LogAndTrace]]",
+        "Forward ref: [[ExecutionManagement]]",
+        "Forward ref: [[StateManagement]]",
+        "Forward ref: [[Cryptography]]",
+        "Forward ref: [[PlatformHealthManagement]]"
+      ]
+    },
+    {
+      "slug": "exp-swa-building-block-view-pp144-153",
+      "cluster": "platform-design",
+      "issues": [
+        "Forward ref: [[UCM]]",
+        "Forward ref: [[Persistency]]",
+        "Forward ref: [[TimeSynchronization]]",
+        "Forward ref: [[LogAndTrace]]",
+        "Forward ref: [[ExecutionManagement]]",
+        "Forward ref: [[Cryptography]]",
+        "Forward ref: [[Persistency]]",
+        "Forward ref: [[LogAndTrace]]",
+        "Forward ref: [[ExecutionManagement]]",
+        "Forward ref: [[Cryptography]]",
+        "Forward ref: [[IntrusionDetectionSystemManager]]"
+      ]
+    },
+    {
+      "slug": "exp-swa-building-block-view-pp174-177",
+      "cluster": "platform-design",
+      "issues": [
+        "Forward ref: [[Registry]]",
+        "Forward ref: [[Persistency]]",
+        "Forward ref: [[Persistency]]",
+        "Forward ref: [[LogAndTrace]]",
+        "Forward ref: [[ExecutionManagement]]",
+        "Forward ref: [[Cryptography]]",
+        "Forward ref: [[IntrusionDetectionSystemManager]]",
+        "Forward ref: [[CommunicationManagement]]",
+        "Forward ref: [[PlatformHealthManagement]]"
+      ]
+    },
+    {
+      "slug": "exp-swa-introduction",
+      "cluster": "platform-design",
+      "issues": [
+        "Forward ref: [[AUTOSAR_FO_EXP_SWArchitecturalDecisions]]",
+        "Forward ref: [[Functional Clusters]]"
+      ]
+    },
+    {
+      "slug": "exp-swa-related-documentation",
+      "cluster": "platform-design",
+      "issues": [
+        "Forward ref: [[AUTOSAR_AP_RS_General]]",
+        "Forward ref: [[AUTOSAR_FO_EXP_SWArchitecturalDecisions]]",
+        "Forward ref: [[Functional Cluster]]"
+      ]
+    }
+  ]
+}

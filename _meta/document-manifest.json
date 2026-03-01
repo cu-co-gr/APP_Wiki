@@ -1,0 +1,61 @@
+{
+  "generated": "2026-02-28T23:24:51.078955+00:00",
+  "pilot_limit": 3,
+  "documents": [
+    {
+      "filename": "AUTOSAR_AP_EXP_PlatformDesign.pdf",
+      "stem": "AUTOSAR_AP_EXP_PlatformDesign",
+      "doc_type": "EXP",
+      "release": "R25-11",
+      "page_count": 104,
+      "cluster_folder": "platform-design",
+      "cluster_display": "PlatformDesign",
+      "arxml_matches": [],
+      "cost_estimate": {
+        "phase2_usd": 0.2496,
+        "phase3_usd": 0.1638,
+        "phase4_usd": 0.0728,
+        "phase5_usd": 0.0,
+        "total_usd": 0.4862
+      },
+      "status": "pending"
+    },
+    {
+      "filename": "AUTOSAR_AP_EXP_SWArchitecture.pdf",
+      "stem": "AUTOSAR_AP_EXP_SWArchitecture",
+      "doc_type": "EXP",
+      "release": "R25-11",
+      "page_count": 269,
+      "cluster_folder": "platform-design",
+      "cluster_display": "PlatformDesign",
+      "arxml_matches": [],
+      "cost_estimate": {
+        "phase2_usd": 0.6456,
+        "phase3_usd": 0.4237,
+        "phase4_usd": 0.1883,
+        "phase5_usd": 0.0,
+        "total_usd": 1.2576
+      },
+      "status": "pending"
+    },
+    {
+      "filename": "AUTOSAR_AP_TR_Methodology.pdf",
+      "stem": "AUTOSAR_AP_TR_Methodology",
+      "doc_type": "TR",
+      "release": "R25-11",
+      "page_count": 139,
+      "cluster_folder": "methodology",
+      "cluster_display": "Methodology",
+      "arxml_matches": [],
+      "cost_estimate": {
+        "phase2_usd": 0.3336,
+        "phase3_usd": 0.2189,
+        "phase4_usd": 0.0973,
+        "phase5_usd": 0.0,
+        "total_usd": 0.6498
+      },
+      "status": "pending"
+    }
+  ],
+  "arxml_files": []
+}

@@ -1,0 +1,32 @@
+# Source PDFs and ARXML — proprietary, large, not part of wiki
+input/pdfs/
+input/arxml/
+input/other/
+
+# Intermediate chunk text files — derivable from PDFs
+_work/
+
+# API key
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code project settings
+.claude/
+
+# Editor
+.vscode/
+*.swp
+*~
